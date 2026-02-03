@@ -1,0 +1,472 @@
+/* estilo de mi web */
+
+/*
+selector{
+    propiedad: valor;
+    color: rojo;
+    alineacion: centrado;
+    }
+*/
+
+/* color palette
+#F8EDE3 crema
+#DFD3C3 beige
+#D0B8A8 rosa viejo
+#8D493A terracota
+*/
+
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+/* font-family: "Mulish", sans-serif */
+
+
+/* 1rem = 16px */
+
+
+/******************************************** estilos generales **************************************/
+/*header {
+    background-color: #8D493A;
+}*/
+
+/**{
+    margin: 0%;
+    padding: 0%;
+}*/
+
+main {
+    background-color: #DFD3C3;
+}
+
+body {
+    font-family: "Mulish", sans-serif;
+    background-color: #DFD3C3;
+}
+
+
+p {
+    color: black;
+    text-align: center;
+    font-family: "Mulish", sans-serif;
+}
+
+/***************************seccion banner************************************************************/
+header img {
+    width: 100%;
+    gap: 20rem;
+}
+
+/***************************seccion barra de navegacion***********************************************/
+
+.nav {
+    background-color: #8D493A;
+    padding: 0.1rem;
+    gap: 20rem;
+}
+
+header ul {
+    list-style: none;
+}
+
+header a {
+    color: black;
+    text-decoration: none;
+}
+
+/**********************************************seccion de presentacion********************************************************/
+.contenedor-presentacion {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+
+}
+
+.presentacion-fachada {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.presentacion-fachada img {
+    width: 30rem;
+}
+
+.presentacion-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: black;
+    text-align: right;
+    font-family: "Mulish", sans-serif;
+    width: 20vw;
+    padding: 0rem 10rem;
+}
+
+
+
+
+
+/**********************************seccion footer**********************************/
+footer {
+    background-color: #8D493A;
+}
+
+.pie-pagina {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    font-family: "Mulish", sans-serif;
+    height: 2.5rem;
+    width: 100vw;
+    margin: 0%;
+}
+
+/**********************************seccion carta**********************************/
+
+/********************************seccion logo************/
+header {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav {
+    width: 100vw;
+    margin: 0%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.logo {
+    width: 10rem;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+/********************************seccion productos************/
+
+/*.titulocarta-elegante {
+    display: flex;
+    justify-content: center;
+    font-family: Mulish, sans-serif;
+}
+
+.contenedor--products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-evenly;
+}
+
+.contenedor-productos {
+    width: 14rem;
+    background-color: #D0B8A8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+}
+
+.descripcion-bebida {
+    text-align: center;
+    list-style: none;
+}
+
+.contenedor-productos img {
+    width: 12rem;
+}
+
+.contenedor-productos .item-bebida-2 img {
+    width: 12rem;
+}
+
+.contenedor-productos .item-bebida-3 img {
+    width: 12rem;
+}
+
+.contenedor-productos .item-bebida-4 img {
+    width: 12rem;
+}*/
+
+
+/*********2da OPCION CON GRID********/
+
+.titulocarta-elegante {
+    display: flex;
+    justify-content: center;
+    font-family: Mulish, sans-serif;
+}
+
+.contenedor--products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 2rem 0rem;
+    justify-items: center;
+    padding: 2rem 0rem;
+}
+
+.contenedor-productos {
+    width: 14rem;
+    background-color: #D0B8A8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+}
+
+.descripcion-bebida {
+    text-align: center;
+    list-style: none;
+}
+
+.contenedor-productos img {
+    width: 12rem;
+}
+
+.contenedor-productos .item-bebida-2 img {
+    width: 12rem;
+}
+
+.contenedor-productos .item-bebida-3 img {
+    width: 12rem;
+}
+
+.contenedor-productos .item-bebida-4 img {
+    width: 12rem;
+}
+
+/**********************************seccion ubicacion**********************************/
+
+.contenedor-mapa {
+    display: flex;
+    justify-content: space-around;
+    padding: 2rem;
+
+}
+
+.maps {
+    width: 50%;
+
+    justify-items: center;
+}
+
+.maps iframe {
+    display: flex;
+    justify-content: center;
+}
+
+.ubicacion-txt {
+    text-align: center;
+    padding: 2rem 0rem 0rem 0rem;
+    width: 50%;
+}
+
+.ubicacion-txt p {
+    text-align: center;
+    /*padding: 0rem 2rem 0rem 0rem;*/
+}
+
+/*******************************media queries para nosotros**********************************/
+@media (max-width: 320px) {
+    * {
+        margin: 0%;
+        padding: 0%;
+    }
+
+    header img {
+        width: 100%;
+
+        gap: 20rem;
+    }
+
+    header img {
+        width: 100%;
+        gap: 20rem;
+    }
+
+    .contenedor-presentacion {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2rem;
+        align-items: center;
+        gap: 2rem;
+
+    }
+
+    .presentacion-fachada {
+        width: 50vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .presentacion-fachada img {
+        width: 15rem;
+    }
+
+    .presentacion-texto {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        color: black;
+        font-family: "Mulish", sans-serif;
+        width: 250px;
+        padding: 0px;
+    }
+
+    .presentacion-texto h1 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .presentacion-texto p {
+        font-size: 12px;
+    }
+}
+
+/*******************************media queries para carta**********************************/
+
+@media (max-width: 320px) {
+
+    .logo {
+        width: 5rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav {
+        width: 100vw;
+        height: 1.5rem;
+        margin: 0%;
+        font-size: 12px;
+        padding: 6px 0px 0px 0px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .titulocarta-elegante {
+        display: flex;
+        justify-content: center;
+        font-family: Mulish, sans-serif;
+        font-size: 16px;
+        padding: 1rem 0rem 0rem 0rem;
+    }
+
+    .contenedor--products {
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+    }
+
+    .contenedor-productos {
+        width: 5rem;
+        background-color: #D0B8A8;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .nombre-bebida {
+        font-size: 12px;
+    }
+
+    .descripcion-bebida {
+        text-align: center;
+        list-style: none;
+        font-size: 10px;
+    }
+
+    .contenedor-productos img {
+        width: 5rem;
+    }
+
+    .contenedor-productos .item-bebida-2 img {
+        width: 5rem;
+    }
+
+    .contenedor-productos .item-bebida-3 img {
+        width: 5rem;
+    }
+
+    .contenedor-productos .item-bebida-4 img {
+        width: 5rem;
+    }
+
+    .pie-pagina {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: black;
+        text-align: center;
+        font-family: "Mulish", sans-serif;
+        height: 1.5rem;
+        width: 98vw;
+        margin: 0%;
+        padding: 0px;
+        font-size: 10px;
+    }
+}
+
+/*******************************media queries para ubicacion**********************************/
+
+@media (max-width: 320px) {
+    .contenedor-mapa {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+
+    }
+
+    .maps {
+    justify-items: center;
+    }
+
+    .maps iframe {
+        display: flex;
+        justify-content: center;
+    }
+
+    .ubicacion-txt {
+        text-align: center;
+        padding: 2rem 0rem 0rem 0rem;
+        width: 50%;
+    }
+
+    .ubicacion-txt h1 {
+        font-size: 16px;
+        padding: 0rem 0rem 0.8rem 0rem;        
+    }
+
+    .ubicacion-txt h2 {
+        font-size: 16px;
+        padding: 0.8rem ;        
+    }
+
+    .ubicacion-txt p {
+        font-size: 12px;       
+    }
+}
